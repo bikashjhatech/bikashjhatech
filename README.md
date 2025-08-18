@@ -12,12 +12,16 @@
   <img src="https://img.shields.io/badge/-Splunk-FD746C?style=for-the-badge&logo=Splunk&logoColor=white" />
 
   <img src="https://img.shields.io/badge/-QRadar-1A1A1A?&style=for-the-badge&logo=IBM&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=Microsoft&logoColor=white" />
+
 </div>
 
-### EDR
+### EDR / XDR
 <div>
   <img src="https://img.shields.io/badge/-CrowdStrike-FC6047?&style=for-the-badge&logo=CrowdStrike&logoColor=white" />
   <img src="https://img.shields.io/badge/-SentinelOne-8E2DE2?style=for-the-badge&logo=SentinelOne&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Microsoft%20Defender-0078D4?&style=for-the-badge&logo=Microsoft-Defender&logoColor=white" />
+
 
 </div>
 
