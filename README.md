@@ -9,10 +9,10 @@
 
 ### SIEM
 <div>
-  <img src="https://img.shields.io/badge/-Splunk-FD746C?style=for-the-badge&logo=Splunk&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/-QRadar-1A1A1A?&style=for-the-badge&logo=IBM&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=Microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Splunk-65A637?style=for-the-badge&logo=splunk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM%20QRadar-0F62FE?style=for-the-badge&logo=ibm&logoColor=white" />
+</div>
 
 </div>
 
