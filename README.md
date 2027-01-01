@@ -18,9 +18,11 @@
 
 ### EDR / XDR
 <div>
-  <img src="https://img.shields.io/badge/-CrowdStrike-FC6047?&style=for-the-badge&logo=CrowdStrike&logoColor=white" />
-  <img src="https://img.shields.io/badge/-SentinelOne-8E2DE2?style=for-the-badge&logo=SentinelOne&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Microsoft%20Defender-0078D4?&style=for-the-badge&logo=Microsoft-Defender&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Defender-0078D4?style=for-the-badge&logo=microsoftdefender&logoColor=white" />
+  <img src="https://img.shields.io/badge/SentinelOne-6B0AEA?style=for-the-badge&logo=sentinelone&logoColor=white" />
+  <img src="https://img.shields.io/badge/CrowdStrike%20Falcon-FC0000?style=for-the-badge&logo=crowdstrike&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cortex%20XDR-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
+</div
 
 
 </div>
